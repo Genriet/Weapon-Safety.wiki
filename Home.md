@@ -11,3 +11,4 @@ class SecondMuzzle : SecondMuzzle
 	class Safe : Mode_Safe {};
 };
 ```
+Unfortunately I didn't find a way to block chambering after attaching magazine, hopefully BI fixes this https://feedback.bistudio.com/T189203
