@@ -1,7 +1,6 @@
 If you want to add support for custom weapons, add the following to the weapon config:
 ```cpp
-modes[] += { "Safe" }; // It is better to overwrite the array completely so "Safe" is the first mode,
-but appending works fine.
+modes[] += { "Safe" }; // It is better to overwrite the array completely so "Safe" is the first mode, but appending works fine.
 class Safe : Mode_Safe {};
 safetyBlocksBolt = true;// If safety should block bolt manipulation
 
